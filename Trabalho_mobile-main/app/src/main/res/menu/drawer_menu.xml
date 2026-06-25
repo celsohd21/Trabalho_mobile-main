@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_new_call"
+        android:title="Novo Chamado" />
+    <item
+        android:id="@+id/nav_list_calls"
+        android:title="Listagem de Chamados" />
+    <item
+        android:id="@+id/nav_statistics"
+        android:title="Estatísticas" />
+    <item
+        android:id="@+id/nav_about"
+        android:title="Sobre o Sistema" />
+</menu>

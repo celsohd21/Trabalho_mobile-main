@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Service Desk Corp</string>
+    <string-array name="status_array">
+        <item>Aberto</item>
+        <item>Em Atendimento</item>
+        <item>Concluído</item>
+    </string-array>
+
+    <string name="dashboard_title">Painel de Controle</string>
+    <string name="register_new_call">Registrar Novo Chamado</string>
+    <string name="view_all_calls">Ver Todos os Chamados</string>
+    <string name="advanced_filtered_search">Busca Avançada com Filtro</string>
+
+    <string name="problem_title_hint">Título do Problema</string>
+    <string name="description_hint">Descrição</string>
+    <string name="location_hint">Localização</string>
+    <string name="type_label">Tipo:</string>
+    <string name="type_infrastructure">Infraestrutura</string>
+    <string name="type_it">TI</string>
+    <string name="status_open_label">Status: Aberto</string>
+    <string name="save_call">Salvar Chamado</string>
+
+    <string name="handle_call_title">Atender Chamado</string>
+    <string name="update_status_label">Atualizar Status:</string>
+    <string name="solution_registry_hint">Registro de Solução</string>
+    <string name="save_updates">Salvar Alterações</string>
+
+    <string name="date_range_label">Período:</string>
+    <string name="start_date">Data Inicial</string>
+    <string name="end_date">Data Final</string>
+    <string name="status_filter_label">Status:</string>
+    <string name="status_open">Aberto</string>
+    <string name="status_handling">Em Atendimento</string>
+    <string name="status_completed">Concluído</string>
+    <string name="apply_filter">Aplicar Filtro</string>
+
+    <string name="call_registered_success">Chamado Registrado com Sucesso</string>
+    <string name="call_updated_success">Chamado Atualizado com Sucesso</string>
+    <string name="title_required_error">Título é obrigatório</string>
+
+</resources>
